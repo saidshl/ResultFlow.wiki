@@ -24,7 +24,7 @@ A comprehensive, lightweight, and powerful implementation of the **Result Patter
 - **[Async Operations](Async-Operations)** - Working with Task<Result<T>>
 
 ### Extensions
-- **[ASP.NET Core Integration](AspNetCore-Integration)** - Web API integration
+- **[ASP.NET Core Integration](ASP.NET Core Integration)** - Web API integration
 - **[FluentValidation Integration](FluentValidation-Integration)** - Validation integration
 
 ### Guides & Patterns
