@@ -18,7 +18,7 @@ A comprehensive, lightweight, and powerful implementation of the **Result Patter
 - **[Result<T> API](Result-API)** - Complete API reference for Result<T>
 
 ### Extensions
-- **[ASP.NET Core Integration](ASP.NET Core Integration)** - Web API integration
+- **[ASP.NET Core Integration](AspNetCore-Integration)** - Web API integration
 - **[FluentValidation Integration](FluentValidation-Integration)** - Validation integration
 
 
