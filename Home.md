@@ -42,7 +42,7 @@ ResultFlow is a modern C# library that implements the Result pattern, providing 
 | Package | Version | Description | Documentation |
 |---------|---------|-------------|---------------|
 | **ResultFlow** | 2.0.2 | Core Result pattern library | [Docs](Installation#resultflow) |
-| **ResultFlow.AspNetCore** | 2.0.2 | ASP.NET Core integration | [Docs](AspNetCore-Integration) |
+| **ResultFlow.AspNetCore** | 2.0.2 | ASP.NET Core integration | [Docs](https://github.com/saidshl/ResultFlow/blob/main/README.md) |
 | **ResultFlow.FluentValidation** | 2.0.2 | FluentValidation integration | [Docs](FluentValidation-Integration) |
 
 ---
